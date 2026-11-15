@@ -33,3 +33,7 @@ Do not use the application for real financial records until data integrity, acce
 ## Recommended next work
 
 Clarify the purpose of `khatabook2/`, document the complete architecture, implement or connect secure persistence, and add tests for balances, payments, collections, permissions, and reporting totals.
+
+## Detailed project documentation
+
+See the [**Project Handbook**](docs/PROJECT_HANDBOOK.md) for this repository's intended users, actual source scope, features, architecture, local setup, known limitations, security constraints, qualification requirements and prioritized future work. Source documentation is not proof of live production completeness.
